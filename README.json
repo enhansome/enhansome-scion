@@ -492,7 +492,7 @@
                 "id": 1001683632,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-22T22:28:54Z",
+                "last_commit": "2026-11-28T22:11:13Z",
                 "open_issues": 0,
                 "owner": "lschulz",
                 "repo": "scion-cpp",
@@ -608,7 +608,7 @@
             "open_issues": 36,
             "owner": "seed-labs",
             "repo": "seed-emulator",
-            "stars": 293,
+            "stars": 292,
             "topics": []
           },
           "first_seen": "2026-08-28T14:34:02.894Z"
@@ -689,7 +689,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:48:58.417Z",
+    "last_updated": "2026-11-29T10:55:42.548Z",
     "original_repository_info": {
       "archived": false,
       "description": " 😎 A list of awesome SCION tools, applications, libraries etc. ",
