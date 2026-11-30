@@ -224,7 +224,7 @@
             "id": 855307267,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-17T15:59:47Z",
+            "last_commit": "2026-11-30T10:17:49Z",
             "open_issues": 1,
             "owner": "netsec-ethz",
             "repo": "scion-java-multiping",
@@ -492,7 +492,7 @@
                 "id": 1001683632,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:11:13Z",
+                "last_commit": "2026-11-29T12:35:06Z",
                 "open_issues": 0,
                 "owner": "lschulz",
                 "repo": "scion-cpp",
@@ -604,8 +604,8 @@
             "id": 296699554,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-25T06:26:01Z",
-            "open_issues": 36,
+            "last_commit": "2026-11-29T15:14:39Z",
+            "open_issues": 35,
             "owner": "seed-labs",
             "repo": "seed-emulator",
             "stars": 292,
@@ -689,7 +689,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:55:42.548Z",
+    "last_updated": "2026-11-30T12:12:28.327Z",
     "original_repository_info": {
       "archived": false,
       "description": " 😎 A list of awesome SCION tools, applications, libraries etc. ",
