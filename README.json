@@ -15,8 +15,8 @@
             "id": 21826148,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T15:18:31Z",
-            "open_issues": 176,
+            "last_commit": "2026-12-01T17:41:08Z",
+            "open_issues": 172,
             "owner": "scionproto",
             "repo": "scion",
             "stars": 588,
@@ -135,7 +135,7 @@
             "id": 110789539,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-09-30T14:08:17Z",
+            "last_commit": "2026-12-01T05:57:01Z",
             "open_issues": 40,
             "owner": "netsec-ethz",
             "repo": "scion-apps",
@@ -430,7 +430,7 @@
                 "id": 678297728,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T13:15:17Z",
+                "last_commit": "2026-12-01T16:37:39Z",
                 "open_issues": 10,
                 "owner": "scionproto-contrib",
                 "repo": "jpan",
@@ -689,7 +689,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T12:12:28.327Z",
+    "last_updated": "2026-12-01T19:50:44.786Z",
     "original_repository_info": {
       "archived": false,
       "description": " 😎 A list of awesome SCION tools, applications, libraries etc. ",
